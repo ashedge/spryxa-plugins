@@ -2,7 +2,7 @@
   "name": "spryxa-official",
   "description": "Official Spryxa plugins for Claude Code, Claude Cowork, and Claude Duet.",
   "owner": {
-    "name": "Spryxa",
+    "name": "AgileCrew, Inc.",
     "url": "https://spryxa.ai"
   },
   "plugins": [

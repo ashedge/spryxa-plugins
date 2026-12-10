@@ -2,7 +2,7 @@
   "name": "Spryxa Official Plugins",
   "description": "Official Spryxa plugins for Grok Bot, Grok Build, and grok.com.",
   "owner": {
-    "name": "Spryxa",
+    "name": "AgileCrew, Inc.",
     "url": "https://spryxa.ai"
   },
   "plugins": {
@@ -12,7 +12,7 @@
         "path": "./"
       },
       "version": "0.2.0",
-      "author": "Spryxa",
+      "author": "AgileCrew, Inc.",
       "description": "Connect Grok Bot and Grok Build to Spryxa's Streamable HTTP MCP server and marketing operator skills.",
       "tags": [
         "marketing",

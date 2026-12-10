@@ -30,3 +30,9 @@ Add `https://github.com/ashedge/spryxa-plugins` (see `.grok-plugin/marketplace.j
 - `plugins/gemini-cli/` — Google Gemini CLI Extension
 - `plugins/gemini-antigravity/` — Google Antigravity Plugin
 - `plugins/grok/` — xAI Grok Bot & Grok Build
+## Publisher
+
+**AgileCrew, Inc.**  
+925 N Point Pkwy, Suite 130  
+Alpharetta, GA 30005, USA  
+https://spryxa.ai
