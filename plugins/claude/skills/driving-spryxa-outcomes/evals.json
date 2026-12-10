@@ -1,0 +1,29 @@
+[
+  {
+    "skills": ["driving-spryxa-outcomes"],
+    "query": "Our goal is more event signups from the website. Set it up in Spryxa.",
+    "expected_behavior": [
+      "Checks spryxa_list_missions before creating (one mission per outcome)",
+      "Creates the mission then pushes for a NUMERIC success metric and timeframe in the brief",
+      "Runs spryxa_start_mission_strategy_sprint and polls spryxa_get_mission at most once per turn"
+    ]
+  },
+  {
+    "skills": ["driving-spryxa-outcomes"],
+    "query": "The strategy sprint finished. Get the agents working.",
+    "expected_behavior": [
+      "Reads plan.priorities via spryxa_get_mission and presents them to the human before anything executes",
+      "Calls spryxa_approve_mission_plan only after human sign-off (or explicit delegation), with the confirm handshake",
+      "Follows the mission's next_step field rather than jumping straight to dispatch"
+    ]
+  },
+  {
+    "skills": ["driving-spryxa-outcomes"],
+    "query": "How is the signups mission going?",
+    "expected_behavior": [
+      "Uses spryxa_get_mission_command_center as the single status read instead of stitching multiple calls",
+      "Surfaces pending decisions from spryxa_get_mission_command_center as blocking items needing a human",
+      "Grounds any outcome claim in spryxa_get_kpi_ledger numbers — never reports fabricated progress"
+    ]
+  }
+]

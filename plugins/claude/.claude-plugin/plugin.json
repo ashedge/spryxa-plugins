@@ -1,0 +1,23 @@
+{
+  "name": "spryxa",
+  "version": "0.2.0",
+  "description": "Connect Claude Code, Claude Cowork, and Claude Duet to Spryxa for outcome-driven marketing, website conversion audits, social content queues, SEO/AI visibility search, platform connections, and approval-gated autonomous workflows.",
+  "author": {
+    "name": "Spryxa",
+    "url": "https://spryxa.ai"
+  },
+  "homepage": "https://spryxa.ai",
+  "repository": "https://github.com/ashedge/spryxa-plugins",
+  "license": "MIT",
+  "keywords": [
+    "spryxa",
+    "marketing",
+    "mcp",
+    "seo",
+    "social-media",
+    "cro",
+    "campaigns",
+    "cowork",
+    "duet"
+  ]
+}

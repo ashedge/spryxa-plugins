@@ -1,0 +1,13 @@
+{
+  "$schema": "https://raw.githubusercontent.com/google-gemini/gemini-cli/main/schemas/gemini-extension.json",
+  "name": "spryxa",
+  "version": "0.2.0",
+  "description": "Connect Gemini CLI and Gemini Agents to Spryxa for outcome-driven marketing missions, website conversion audits, social content queues, SEO/AI visibility search, platform connections, and approval-gated autonomous workflows.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "spryxa": {
+      "httpUrl": "https://app.spryxa.ai/mcp",
+      "timeout": 30000
+    }
+  }
+}

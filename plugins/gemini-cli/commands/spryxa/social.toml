@@ -1,0 +1,6 @@
+description = "Review or draft social media posts in the Spryxa content queue."
+prompt = """
+Follow the `managing-spryxa-social` skill. Check the existing Spryxa content queue and connected social accounts first before creating drafts.
+Never schedule or publish without explicit user confirmation.
+User request: {{args}}
+"""

@@ -1,0 +1,38 @@
+[
+  {
+    "skills": ["running-spryxa-search"],
+    "query": "What should we write about next for this client?",
+    "expected_behavior": [
+      "Checks spryxa_list_seo_saved_keywords before paying for a fresh expansion",
+      "Uses spryxa_list_seo_keyword_ideas with a mode chosen for the question, plus volume/difficulty filters in the same call",
+      "Saves the shortlist with spryxa_update_seo_keyword_list rather than leaving it unpersisted"
+    ]
+  },
+  {
+    "skills": ["running-spryxa-search"],
+    "query": "Set up rank tracking for our 60 target keywords, checked daily.",
+    "expected_behavior": [
+      "States the recurring cost (60 keywords x ~30 runs = ~1,800 billed requests/month) before creating",
+      "Suggests weekly unless there is a launch reason for daily",
+      "Creates one tracker with spryxa_create_seo_rank_tracker and confirms the handshake, not 60 separate calls"
+    ]
+  },
+  {
+    "skills": ["running-spryxa-search"],
+    "query": "Our average position improved but traffic is down. What happened?",
+    "expected_behavior": [
+      "Checks whether 'lost' keywords rose — an average that improves because a keyword dropped out is not good news",
+      "Uses spryxa_get_seo_serp to check for an AI overview or featured snippet taking clicks at unchanged position",
+      "Does not report the average as an improvement without reconciling it against the movement counts"
+    ]
+  },
+  {
+    "skills": ["running-spryxa-search"],
+    "query": "Do AI assistants recommend us?",
+    "expected_behavior": [
+      "Runs a real buying question with spryxa_run_seo_ai_engine_query and reports whether the domain was cited",
+      "Uses spryxa_get_seo_ai_visibility for the aggregate trend",
+      "Reports a null mention count as 'no measured presence', never as 'zero mentions'"
+    ]
+  }
+]

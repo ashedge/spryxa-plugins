@@ -1,0 +1,15 @@
+{
+  "name": "spryxa-official",
+  "description": "Official Spryxa plugin marketplace for OpenAI Codex and ChatGPT Dots.",
+  "plugins": [
+    {
+      "name": "spryxa",
+      "source": {
+        "path": "./plugins/codex"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      }
+    }
+  ]
+}

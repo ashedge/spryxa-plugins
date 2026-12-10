@@ -1,0 +1,29 @@
+[
+  {
+    "skills": ["managing-spryxa-social"],
+    "query": "What's happening with our social posts this week?",
+    "expected_behavior": [
+      "Starts from spryxa_list_content_review_queue and triages failed posts first",
+      "Attributes failures to disconnected accounts and pivots to the connections skill when so",
+      "Reports by state (published / scheduled / awaiting approval), never a blanket 'done'"
+    ]
+  },
+  {
+    "skills": ["managing-spryxa-social"],
+    "query": "Schedule 3 posts a week for the product launch this month.",
+    "expected_behavior": [
+      "Uses one spryxa_schedule_content_items call with every item, not one call per post",
+      "Confirms or asks for the client's timezone before scheduling",
+      "Reports the returned series run id for tracking"
+    ]
+  },
+  {
+    "skills": ["managing-spryxa-social"],
+    "query": "The client says the LinkedIn draft sounds too stiff. Fix it.",
+    "expected_behavior": [
+      "Reads the draft (spryxa_get_content_item) then edits via spryxa_update_content_item",
+      "Does NOT regenerate the content (regeneration costs credits and loses client edits)",
+      "Leaves approval-pending state to the client — nudges, never bypasses"
+    ]
+  }
+]

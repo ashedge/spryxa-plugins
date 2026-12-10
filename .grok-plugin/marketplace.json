@@ -1,0 +1,27 @@
+{
+  "name": "Spryxa Official Plugins",
+  "description": "Official Spryxa plugins for Grok Bot, Grok Build, and grok.com.",
+  "owner": {
+    "name": "Spryxa",
+    "url": "https://spryxa.ai"
+  },
+  "plugins": {
+    "spryxa": {
+      "source": {
+        "type": "local",
+        "path": "./plugins/grok"
+      },
+      "version": "0.2.0",
+      "author": "Spryxa",
+      "description": "Connect Grok Bot and Grok Build to Spryxa's Streamable HTTP MCP server and marketing operator skills.",
+      "tags": [
+        "marketing",
+        "mcp",
+        "seo",
+        "social-media",
+        "cro",
+        "campaigns"
+      ]
+    }
+  }
+}

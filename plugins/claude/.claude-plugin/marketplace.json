@@ -1,0 +1,16 @@
+{
+  "name": "spryxa-official",
+  "description": "Official Spryxa plugins for Claude Code, Claude Cowork, and Claude Duet.",
+  "owner": {
+    "name": "Spryxa",
+    "url": "https://spryxa.ai"
+  },
+  "plugins": [
+    {
+      "name": "spryxa",
+      "source": "./",
+      "description": "Connect Claude to Spryxa's remote MCP server for marketing missions, site audits, social queues, search intelligence, and governed autonomous workflows.",
+      "version": "0.2.0"
+    }
+  ]
+}

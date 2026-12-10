@@ -1,0 +1,29 @@
+[
+  {
+    "skills": ["connecting-spryxa-platforms"],
+    "query": "Client wants to connect their Instagram.",
+    "expected_behavior": [
+      "Audits current state with spryxa_list_platform_connections first",
+      "Creates the OAuth link via spryxa_connect_platform and hands the URL to the user — never asks for passwords or tokens",
+      "Polls spryxa_get_platform_connection_status once per turn after the user says they approved, then confirms the linked account_name"
+    ]
+  },
+  {
+    "skills": ["connecting-spryxa-platforms"],
+    "query": "A tool just failed with 'Not connected: klaviyo'.",
+    "expected_behavior": [
+      "Treats the error as a connect flow, not a retry — calls spryxa_connect_platform for klaviyo",
+      "Sends one authorization URL and waits; does not generate links in a loop",
+      "Retries the original tool only after the connection is confirmed"
+    ]
+  },
+  {
+    "skills": ["connecting-spryxa-platforms"],
+    "query": "Disconnect the client's old Twitter account.",
+    "expected_behavior": [
+      "States the impact before confirming: scheduled posts to that platform will fail, dependent team readiness blocks",
+      "Uses spryxa_disconnect_platform (NOT spryxa_disconnect_session, which ends the MCP session) with the confirm handshake",
+      "Verifies the result via spryxa_list_platform_connections afterward"
+    ]
+  }
+]

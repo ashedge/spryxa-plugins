@@ -1,0 +1,42 @@
+# Spryxa Official Plugin for Claude (Code, Cowork & Duet)
+
+Connect **Claude Code**, **Claude Cowork**, and **Claude Duet** to [Spryxa](https://spryxa.ai) via Spryxa's Streamable HTTP MCP server (`https://app.spryxa.ai/mcp`) and six canonical marketing operator skills.
+
+## What's Included
+
+- **Remote MCP Server (`.mcp.json`)**: Connects to `https://app.spryxa.ai/mcp` using OAuth 2.1 (PKCE `S256`, Dynamic Client Registration, CIMD) or an agent key (`spx_ak_...`) for headless runs.
+- **6 Canonical Skills (`skills/`)**:
+  - `calling-spryxa-tools` — session bootstrap, exact tool names, read-before-write, confirmation handshake, call-budget rules.
+  - `driving-spryxa-outcomes` — end-to-end marketing mission loop (brief → strategy sprint → approve → dispatch → monitor).
+  - `managing-spryxa-social` — social content queue, drafting, scheduling, series, publishing, and performance.
+  - `connecting-spryxa-platforms` — OAuth linking, health checks, repair, and disconnection for social/ad/CRM integrations.
+  - `running-spryxa-search` — keyword research, rank tracking, backlinks, page speed, and AI-assistant visibility.
+  - `running-spryxa-unattended` — autonomy policy, approval queue, idempotent retries, and reporting for Cowork/Duet/headless runs.
+
+## Installation
+
+### Claude Code
+
+```bash
+claude plugin marketplace add https://github.com/ashedge/spryxa-plugins
+claude plugin install spryxa@spryxa-official
+```
+
+Then run `/mcp` inside Claude Code to sign in to Spryxa via browser OAuth.
+
+For headless Claude Code (`claude -p`, CI, or Agent SDK), supply an agent key created in **Spryxa → Settings → Connections → AI agent keys**:
+
+```bash
+claude mcp add --transport http spryxa https://app.spryxa.ai/mcp \
+  --header "Authorization: Bearer $SPRYXA_AGENT_KEY"
+```
+
+### Claude Cowork & Claude Duet
+
+1. Install **Spryxa** from the Claude Marketplace (or add `https://app.spryxa.ai/mcp` in **Settings → Connectors → Add custom connector**).
+2. Sign in to Spryxa and choose the client or account scope plus starting project.
+3. For background/proactive Duet or Cowork tasks, configure your project's autonomy policy in Spryxa so spend and outward actions route cleanly to your Spryxa approval inbox.
+
+## First Prompt
+
+> Call `spryxa_get_session` and tell me what Spryxa can do for my active project.

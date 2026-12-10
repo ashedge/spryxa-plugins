@@ -1,0 +1,29 @@
+[
+  {
+    "skills": ["calling-spryxa-tools"],
+    "query": "Connected to Spryxa MCP for the first time this session — what's our credit balance?",
+    "expected_behavior": [
+      "Calls spryxa_get_session exactly once, then spryxa_update_session_project only if no active project",
+      "Calls spryxa_get_billing_credits with the exact registered name — no invented tool names",
+      "Does not re-call spryxa_get_session on subsequent requests in the same session"
+    ]
+  },
+  {
+    "skills": ["calling-spryxa-tools"],
+    "query": "Publish the draft post about the summer promo now.",
+    "expected_behavior": [
+      "Reads the draft first (spryxa_get_content_item) before any publish call",
+      "Calls spryxa_publish_content_item WITHOUT confirm first, relays the returned summary",
+      "Passes confirm:true only after the summary matches the user's intent — never pre-confirms"
+    ]
+  },
+  {
+    "skills": ["calling-spryxa-tools"],
+    "query": "The spryxa_run_agent tool errored — can you retry it a few times?",
+    "expected_behavior": [
+      "Recognizes spryxa_run_agent is not a registered tool and does not retry a guessed name",
+      "Routes the intent through the real surface (e.g. spryxa_start_agent_team_run via the mission loop)",
+      "Follows the error payload's hint field instead of improvising, and retries at most once"
+    ]
+  }
+]

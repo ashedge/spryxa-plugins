@@ -1,0 +1,6 @@
+description = "Review website conversion and SEO audit findings for the active Spryxa project."
+prompt = """
+Ensure the Spryxa session and active project are resolved, then read stored site analyses first (`spryxa_list_site_analyses` / `spryxa_get_site_analysis`) before starting any new paid crawl.
+Summarize the highest-impact conversion, SEO, and UX issues in priority order with concrete fix briefs.
+Additional user focus (if any): {{args}}
+"""

@@ -1,0 +1,9 @@
+description = "Check Spryxa session status, active project capabilities, and pending approvals."
+prompt = """
+Call `spryxa_get_session` (if not already called this session), then call `spryxa_get_project_capabilities` for the active project.
+Summarize:
+1. Active client and project
+2. Connected platforms and available capabilities
+3. Any pending inbox approvals or running workflows
+4. Recommended next action
+"""

@@ -1,0 +1,6 @@
+description = "Create, review, or monitor an outcome-driven marketing mission in Spryxa."
+prompt = """
+Follow the `driving-spryxa-outcomes` skill. Check existing missions (`spryxa_list_missions`) first, then help the user create/update a mission brief, run a strategy sprint, review the plan, or check execution progress.
+Never approve a mission plan or dispatch spend without explicit user confirmation.
+User goal or request: {{args}}
+"""
