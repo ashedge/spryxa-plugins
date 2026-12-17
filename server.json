@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ashedge/spryxa",
+  "title": "Spryxa",
+  "description": "Review website audits, plan marketing campaigns and manage content approvals in Spryxa.",
+  "websiteUrl": "https://spryxa.ai/connect",
+  "repository": {
+    "url": "https://github.com/ashedge/spryxa-plugins",
+    "source": "github"
+  },
+  "version": "0.2.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.spryxa.ai/mcp"
+    }
+  ]
+}
