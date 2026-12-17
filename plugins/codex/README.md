@@ -1,10 +1,14 @@
 # Spryxa Official Plugin for OpenAI Codex & ChatGPT Dots
 
-Connect **OpenAI Codex**, **ChatGPT Dots**, and **ChatGPT Apps / Connectors** to [Spryxa](https://spryxa.ai) via Spryxa's Streamable HTTP MCP server (`https://app.spryxa.ai/mcp`) and six canonical marketing operator skills.
+Connect **OpenAI Codex**, **ChatGPT Dots**, and **ChatGPT Apps / Connectors** to [Spryxa](https://spryxa.ai) via Spryxa's Streamable HTTP MCP server (`https://app.spryxa.ai/mcp`) and eight skills.
+
+## Project shortcuts
+
+Use the status and inbox skills to review the active project and pending decisions. These checks use read operations only. Access depends on your Spryxa role. For a limited tool list, begin with the current project and check which tools the connection exposes.
 
 ## What's Included
 
-- **Plugin Manifest (`.codex-plugin/plugin.json`) & Marketplace (`.agents/plugins/marketplace.json`)**: Configures the remote Spryxa MCP server (`https://app.spryxa.ai/mcp`) and bundles all 6 Spryxa skills.
+- **Plugin Manifest (`.codex-plugin/plugin.json`) & Marketplace (`.agents/plugins/marketplace.json`)**: Configures the remote Spryxa MCP server (`https://app.spryxa.ai/mcp`) and bundles all eight Spryxa skills.
 - **Remote MCP Server (`.mcp.json`)**: OAuth 2.1 with PKCE `S256`, Dynamic Client Registration, and CIMD; also supports Spryxa agent keys (`spx_ak_...`) for headless or Responses API agents.
 - **6 Canonical Skills (`skills/`)**: `calling-spryxa-tools`, `driving-spryxa-outcomes`, `managing-spryxa-social`, `connecting-spryxa-platforms`, `running-spryxa-search`, and `running-spryxa-unattended`.
 
@@ -39,3 +43,5 @@ Use a Spryxa agent key (`SPRYXA_AGENT_KEY`) with `server_url: "https://app.spryx
 ## First Prompt
 
 > Call `spryxa_get_session` and tell me what Spryxa can do for my active project.
+
+[Privacy](https://spryxa.ai/privacy-policy) · [Terms](https://spryxa.ai/terms-of-service) · [Support](https://spryxa.ai/contact-us)

@@ -38,9 +38,9 @@ Every tool's `_meta["spryxa/tool"]` gives its `risk`, `credit_cost` and
 
 ## 2. Doing the work
 
-- **Internal steps under `auto`:** call them. If a tool returns
-  `confirmation_required`, re-send with `confirm:true`. Under `auto` that is
-  your decision to make.
+- **Internal steps under `auto`:** stay within the agreed task. When a tool returns
+  `confirmation_required`, stop that step and request a decision from a person.
+  Never grant approval on the user’s behalf.
 - **Spend and outward steps under `queue`:** call the tool normally. You get
   `approval_pending` with `structuredContent.error.approval_request_id`. Nothing ran
   and nothing was charged. **Do not stop the run.** Note the id and move on

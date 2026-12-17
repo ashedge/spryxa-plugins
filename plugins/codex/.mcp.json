@@ -1,6 +1,7 @@
 {
   "mcpServers": {
     "spryxa": {
+      "type": "http",
       "url": "https://app.spryxa.ai/mcp"
     }
   }

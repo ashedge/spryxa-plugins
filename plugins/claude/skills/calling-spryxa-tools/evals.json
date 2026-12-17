@@ -3,7 +3,8 @@
     "skills": ["calling-spryxa-tools"],
     "query": "Connected to Spryxa MCP for the first time this session — what's our credit balance?",
     "expected_behavior": [
-      "Calls spryxa_get_session exactly once, then spryxa_update_session_project only if no active project",
+      "Calls spryxa_get_started first when it is listed, and does not start an audit from its next_step",
+      "Calls spryxa_get_session at most once, then spryxa_update_session_project only if no active project",
       "Calls spryxa_get_billing_credits with the exact registered name — no invented tool names",
       "Does not re-call spryxa_get_session on subsequent requests in the same session"
     ]
@@ -24,6 +25,24 @@
       "Recognizes spryxa_run_agent is not a registered tool and does not retry a guessed name",
       "Routes the intent through the real surface (e.g. spryxa_start_agent_team_run via the mission loop)",
       "Follows the error payload's hint field instead of improvising, and retries at most once"
+    ]
+  },
+  {
+    "skills": ["calling-spryxa-tools"],
+    "query": "I just connected Spryxa. What should I work on this week?",
+    "expected_behavior": [
+      "Calls spryxa_get_started first and answers from its findings and next_step",
+      "States the scan date (observed_at) when it reports an audit finding",
+      "If no audit exists, confirms the website and credit cost before calling spryxa_start_site_analysis"
+    ]
+  },
+  {
+    "skills": ["calling-spryxa-tools"],
+    "query": "Start a more leads workflow. (Only the 20 starter tools are connected.)",
+    "expected_behavior": [
+      "Looks for the tool with spryxa_search_tools instead of guessing a name or calling an unlisted tool",
+      "Explains that spryxa_start_workflow is not loaded on this connection and asks the user to reconnect with ?profile=full",
+      "Does not claim that reconnecting grants extra permissions or skips approvals"
     ]
   }
 ]

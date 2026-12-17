@@ -1,6 +1,10 @@
 # Spryxa Official Plugin for Claude (Code, Cowork & Duet)
 
-Connect **Claude Code**, **Claude Cowork**, and **Claude Duet** to [Spryxa](https://spryxa.ai) via Spryxa's Streamable HTTP MCP server (`https://app.spryxa.ai/mcp`) and six canonical marketing operator skills.
+Connect **Claude Code**, **Claude Cowork**, and **Claude Duet** to [Spryxa](https://spryxa.ai) via Spryxa's Streamable HTTP MCP server (`https://app.spryxa.ai/mcp`) and eight skills.
+
+## Project shortcuts
+
+Use `/spryxa:status` to check the active project and its latest audit, and `/spryxa:inbox` to see pending decisions. These checks use read operations only. Access depends on your Spryxa role. For a limited tool list, begin with the current project and check which tools the connection exposes.
 
 ## What's Included
 
@@ -33,10 +37,12 @@ claude mcp add --transport http spryxa https://app.spryxa.ai/mcp \
 
 ### Claude Cowork & Claude Duet
 
-1. Install **Spryxa** from the Claude Marketplace (or add `https://app.spryxa.ai/mcp` in **Settings → Connectors → Add custom connector**).
+1. Add `https://app.spryxa.ai/mcp` in **Settings → Connectors → Add custom connector**.
 2. Sign in to Spryxa and choose the client or account scope plus starting project.
 3. For background/proactive Duet or Cowork tasks, configure your project's autonomy policy in Spryxa so spend and outward actions route cleanly to your Spryxa approval inbox.
 
 ## First Prompt
 
 > Call `spryxa_get_session` and tell me what Spryxa can do for my active project.
+
+[Privacy](https://spryxa.ai/privacy-policy) · [Terms](https://spryxa.ai/terms-of-service) · [Support](https://spryxa.ai/contact-us)

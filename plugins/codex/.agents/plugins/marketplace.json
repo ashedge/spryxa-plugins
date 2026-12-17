@@ -5,7 +5,8 @@
     {
       "name": "spryxa",
       "source": {
-        "path": "./"
+        "path": "./",
+        "source": "local"
       },
       "policy": {
         "installation": "AVAILABLE"

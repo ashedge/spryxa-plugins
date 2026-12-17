@@ -9,8 +9,8 @@
     {
       "name": "spryxa",
       "source": "./plugins/claude",
-      "description": "Connect Claude to Spryxa's remote MCP server for marketing missions, site audits, social queues, search intelligence, and governed autonomous workflows.",
-      "version": "0.2.0"
+      "description": "Review Spryxa website audits, check pending marketing decisions, plan campaigns and manage content with your team.",
+      "version": "0.3.0"
     }
   ]
 }
