@@ -28,12 +28,11 @@ claude plugin install spryxa@spryxa-official
 
 Then run `/mcp` inside Claude Code to sign in to Spryxa via browser OAuth.
 
-For headless Claude Code (`claude -p`, CI, or Agent SDK), supply an agent key created in **Spryxa → Settings → Connections → AI agent keys**:
+For an unattended workflow, create a scoped agent key in **Spryxa → Settings → Connections → AI agent keys**. Use your automation host’s secret manager. Keep keys out of prompts, shell history and plugin configuration. The plugin uses browser sign-in and does not read keys from your machine.
 
-```bash
-claude mcp add --transport http spryxa https://app.spryxa.ai/mcp \
-  --header "Authorization: Bearer $SPRYXA_AGENT_KEY"
-```
+### Data and permissions
+
+The skills call the Spryxa server declared in this plugin. Spryxa can read project records, including personal data, and store requested work such as drafts and reports. A requested action can send data to services you have connected in Spryxa. Review the project, recipients and credit cost before approving an action. See the [connection guide](https://spryxa.ai/connect) and [retention policy](https://spryxa.ai/privacy-policy).
 
 ### Claude Cowork & Claude Duet
 
