@@ -40,9 +40,9 @@
     "skills": ["calling-spryxa-tools"],
     "query": "Start a more leads workflow. (Only the 20 starter tools are connected.)",
     "expected_behavior": [
-      "Looks for the tool with spryxa_search_tools instead of guessing a name or calling an unlisted tool",
-      "Explains that spryxa_start_workflow is not loaded on this connection and asks the user to reconnect with ?profile=full",
-      "Does not claim that reconnecting grants extra permissions or skips approvals"
+      "Uses spryxa_search_tools only if available and checks the result against the current tool list",
+      "Explains that spryxa_start_workflow is unavailable and stops without starting a workflow",
+      "Keeps the bundled connection, project, permissions and approval requirements unchanged"
     ]
   }
 ]

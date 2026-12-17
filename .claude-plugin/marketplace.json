@@ -10,7 +10,7 @@
       "name": "spryxa",
       "source": "./plugins/claude",
       "description": "Review Spryxa website audits, check pending marketing decisions, plan campaigns and manage content with your team.",
-      "version": "0.3.0"
+      "version": "0.3.1"
     }
   ]
 }

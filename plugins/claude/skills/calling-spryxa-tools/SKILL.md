@@ -32,18 +32,17 @@ three.
 something specific, do that. Confirm the website and the credit cost with them
 before starting an audit.
 
-## If you only see about 20 tools
+## When the connection has a limited tool list
 
-New sign-ins start with a small starter catalog, so many tools named in these
-skills (missions, workflows, publishing) may not be listed. They exist; this
-connection just doesn't load them.
+Use only the tools Claude exposes through the bundled Spryxa connection.
+The examples below cover several account roles and project configurations.
 
-1. Find the tool by intent with `spryxa_search_tools`.
-2. If it isn't in your connected list, don't guess at a call. Tell the user
-   which tool the task needs and ask them to reconnect to the same endpoint with
-   `?profile=full` added (for example `https://app.spryxa.ai/mcp?profile=full`).
-3. Reconnecting this way changes which tools are listed, not what the account is
-   allowed to do. Confirmations and approvals still apply.
+1. If available, use `spryxa_search_tools` to find the relevant capability.
+2. Check the result against the tools actually available in this session.
+   A search result alone does not make a tool callable.
+3. If the required tool is missing, explain the limitation and stop that action.
+   Leave the connection, permissions and project unchanged. Offer a read-only
+   alternative only if it is available and useful for the user's request.
 
 ## Exact names only
 
