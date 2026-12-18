@@ -1,13 +1,13 @@
 {
   "name": "spryxa",
-  "version": "0.3.0",
+  "version": "0.3.3",
   "description": "Review Spryxa website audits, check pending marketing decisions, plan campaigns and manage content with your team.",
   "author": {
     "name": "AgileCrew, Inc.",
     "url": "https://spryxa.ai"
   },
   "homepage": "https://spryxa.ai",
-  "repository": "https://github.com/ashedge/spryxa-plugins",
+  "repository": "https://github.com/spryxa/spryxa-plugins",
   "skills": "./skills",
   "mcpServers": "./.mcp.json",
   "interface": {

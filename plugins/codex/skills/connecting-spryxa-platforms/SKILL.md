@@ -18,21 +18,28 @@ organization has connected it — never report it as available. Start every
 connection conversation here; never trial-call tools to discover connection
 state.
 
-## Connect a social account (LinkedIn, Instagram, Facebook, Twitter)
+## Connect a social, Search Console or ad account
+
+Covers LinkedIn, Instagram, Facebook, Twitter, Google Search Console, and the
+Google, Meta, LinkedIn and Reddit ad accounts.
 
 1. `spryxa_connect_platform` with the platform → returns
-   `authorization_url` (+ fallback `connection_page_url`).
+   `authorization_url`, `connection_request_id` and a fallback
+   `connection_page_url`.
 2. Give the user the URL and tell them to approve in their browser.
 3. After they say they've approved: `spryxa_get_platform_connection_status`
-   for that request. Check once per turn — OAuth takes as long as the human
+   with that `connection_request_id`. Check once per turn — OAuth takes as long as the human
    takes.
 4. Confirm back the connected `account_name` so the user knows which account
    got linked.
 
-## Connect a third-party platform (Mailchimp, HubSpot, Google Ads, Klaviyo, Reddit)
+## Connect another platform (Mailchimp, HubSpot, Klaviyo, GitHub…)
 
-Same flow via `spryxa_connect_platform`. Reach for it reactively
-too: any tool error saying `Not connected: <platform>` means this flow, not a
+Same tool, but the link comes without a `connection_request_id`: verify with
+`spryxa_list_platform_connections` after the user approves. Gmail and Constant
+Contact email delivery connect only in Spryxa Settings; send the user there.
+
+Reach for this flow reactively too: any tool error saying `Not connected: <platform>` means this flow, not a
 retry.
 
 ## Repair

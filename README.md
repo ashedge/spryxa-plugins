@@ -6,23 +6,23 @@ Official plugins connecting **Claude (Code, Cowork, Duet)**, **OpenAI (Codex, Ch
 
 ### Claude Code / Cowork / Duet
 ```bash
-claude plugin marketplace add https://github.com/ashedge/spryxa-plugins
+claude plugin marketplace add https://github.com/spryxa/spryxa-plugins
 claude plugin install spryxa@spryxa-official
 ```
 
 ### OpenAI Codex / ChatGPT Dots
-Add `https://github.com/ashedge/spryxa-plugins` as a plugin marketplace (see `.agents/plugins/marketplace.json`) or enable `spryxa@spryxa-official` in `.codex/config.toml`.
+Add `https://github.com/spryxa/spryxa-plugins` as a plugin marketplace (see `.agents/plugins/marketplace.json`) or enable `spryxa@spryxa-official` in `.codex/config.toml`.
 
 ### Google Gemini CLI
 ```bash
-gemini extensions install https://github.com/ashedge/spryxa-plugins
+gemini extensions install https://github.com/spryxa/spryxa-plugins
 ```
 
 ### Google Antigravity
 Install `plugins/gemini-antigravity` into `~/.gemini/config/plugins/spryxa` or via the Antigravity Agent Marketplace.
 
 ### xAI Grok Bot / Grok Build
-Add `https://github.com/ashedge/spryxa-plugins` (see `.grok-plugin/marketplace.json`) or connect `https://app.spryxa.ai/mcp` at `grok.com/connectors`.
+Add `https://github.com/spryxa/spryxa-plugins` (see `.grok-plugin/marketplace.json`) or connect `https://app.spryxa.ai/mcp` at `grok.com/connectors`.
 
 ## Packages
 - `plugins/claude/` — Claude Code, Claude Cowork, Claude Duet

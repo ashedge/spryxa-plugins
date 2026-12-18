@@ -4,6 +4,8 @@ Check project status, review website audits and manage marketing work through th
 
 ## Get started
 
+In Claude Code, install with `/plugin install spryxa --marketplace spryxa/spryxa-plugins`.
+
 1. Select Spryxa in Claude and sign in through your browser. In Claude Code, open `/mcp` and select the bundled Spryxa connection.
 2. Choose the workspace and starting project you want Claude to use.
 3. Ask “Which Spryxa project is active, and what did the latest website audit find?”
@@ -11,6 +13,10 @@ Check project status, review website audits and manage marketing work through th
 ## Project shortcuts
 
 Use `/spryxa:status` to check the active project and its latest audit, and `/spryxa:inbox` to see pending decisions. These checks use read operations only. Access depends on your Spryxa role. For a limited tool list, begin with the current project and check which tools the connection exposes.
+
+The bundled connection requests the full tool catalog. Account and project permissions still apply. If a required tool is missing, Claude reports the limitation.
+
+Use /spryxa:audit for website findings, /spryxa:mission to plan a goal and /spryxa:social to review content. Confirm the scope and cost before starting paid work.
 
 ## Other skills
 

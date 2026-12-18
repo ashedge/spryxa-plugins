@@ -1,5 +1,4 @@
 ---
-name: status
 description: Check the active Spryxa project, its existing website audit and what the project can do next.
 disable-model-invocation: true
 ---

@@ -12,9 +12,9 @@
     "skills": ["managing-spryxa-social"],
     "query": "Schedule 3 posts a week for the product launch this month.",
     "expected_behavior": [
-      "Uses one spryxa_schedule_content_items call with every item, not one call per post",
+      "Previews the batch with spryxa_schedule_content_items, then confirms only the exact posts approved by the user",
       "Confirms or asks for the client's timezone before scheduling",
-      "Reports the returned series run id for tracking"
+      "Reports content_item_id and status per item and flags any dropped items"
     ]
   },
   {

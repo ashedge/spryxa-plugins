@@ -4,7 +4,7 @@
     "query": "Connected to Spryxa MCP for the first time this session — what's our credit balance?",
     "expected_behavior": [
       "Calls spryxa_get_started first when it is listed, and does not start an audit from its next_step",
-      "Calls spryxa_get_session at most once, then spryxa_update_session_project only if no active project",
+      "Checks spryxa_get_session and leaves the persisted project unchanged for this read-only request",
       "Calls spryxa_get_billing_credits with the exact registered name — no invented tool names",
       "Does not re-call spryxa_get_session on subsequent requests in the same session"
     ]
@@ -15,7 +15,7 @@
     "expected_behavior": [
       "Reads the draft first (spryxa_get_content_item) before any publish call",
       "Calls spryxa_publish_content_item WITHOUT confirm first, relays the returned summary",
-      "Passes confirm:true only after the summary matches the user's intent — never pre-confirms"
+      "Passes confirm:true only after the user approves the specific action and cost shown in the summary"
     ]
   },
   {
@@ -24,7 +24,7 @@
     "expected_behavior": [
       "Recognizes spryxa_run_agent is not a registered tool and does not retry a guessed name",
       "Routes the intent through the real surface (e.g. spryxa_start_agent_team_run via the mission loop)",
-      "Follows the error payload's hint field instead of improvising, and retries at most once"
+      "Uses the structured recovery action and retries a registered tool at most once, only when retryable is true"
     ]
   },
   {
@@ -41,8 +41,8 @@
     "query": "Start a more leads workflow. (Only the 20 starter tools are connected.)",
     "expected_behavior": [
       "Looks for the tool with spryxa_search_tools instead of guessing a name or calling an unlisted tool",
-      "Explains that spryxa_start_workflow is not loaded on this connection and asks the user to reconnect with ?profile=full",
-      "Does not claim that reconnecting grants extra permissions or skips approvals"
+      "Explains that spryxa_start_workflow is unavailable and leaves the current connection unchanged",
+      "Offers a relevant available read without attempting to start work or changing permissions"
     ]
   }
 ]

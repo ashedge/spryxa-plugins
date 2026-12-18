@@ -43,7 +43,8 @@ Poll `spryxa_get_mission` (once per turn, not in a loop) until
 ### 3. Review, THEN approve
 Read `plan.priorities` from `spryxa_get_mission` and present them to the
 human: title, rationale, owner team, expected impact, sequencing. Then
-`spryxa_approve_mission_plan` — with the confirm handshake — only when the
+`spryxa_approve_mission_plan` — with `plan_revision` set to the
+`plan.revision` you reviewed, and the confirm handshake — only when the
 human has signed off (or has delegated approval to you explicitly).
 
 Approval is load-bearing twice over: it unlocks STRATEGY → EXECUTION, and
@@ -85,7 +86,7 @@ kept), and the new plan goes back through step 3's review-and-approve gate.
   decide), don't re-dispatch.
 - Don't fabricate progress. If `spryxa_get_workflow_run` says running,
   report running. Outcome claims come only from `spryxa_get_kpi_ledger` /
-  `spryxa_list_site_analyses` numbers.
+  `spryxa_get_site_analysis_comparison` numbers.
 - Site changes and campaigns launched outside a mission still follow their
   own gates (`spryxa_start_site_change` → human → `spryxa_promote_site_change`);
   a mission does not waive them.

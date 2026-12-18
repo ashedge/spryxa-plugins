@@ -18,7 +18,10 @@ These never call the provider and cost nothing:
 - `spryxa_run_seo_page_speed_test` with `history: true` — past measurements.
 - `spryxa_get_seo_data_usage` — what this project has spent so far.
 
-Reach for a paid call only when the answer genuinely is not there yet.
+Before a fresh lookup, tell the user which query, URL or domain goes to
+the external provider. Check that the user authorized this scope and spend.
+A read can incur provider costs even when its Spryxa credit cost is zero.
+Do not include credentials or private customer data in queries.
 
 ## Choosing a keyword
 

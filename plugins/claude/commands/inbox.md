@@ -1,5 +1,4 @@
 ---
-name: inbox
 description: Summarize pending Spryxa decisions for the active project without approving or rejecting anything.
 disable-model-invocation: true
 ---
